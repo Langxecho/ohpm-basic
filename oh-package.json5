@@ -1,0 +1,43 @@
+{
+  "name": "@langxecho/basic",
+  "version": "1.0.0",
+  "description": "HarmonyOS NEXT 基础工具库 - 提供路由、存储、日志、日期等常用工具类",
+  "main": "Index.ets",
+  "author": "langxecho",
+  "license": "Apache-2.0",
+  "keywords": [
+    "harmonyos",
+    "harmonyos-next",
+    "arkts",
+    "utility",
+    "router",
+    "storage",
+    "logger",
+    "date",
+    "toolkit",
+    "har"
+  ],
+  "repository": "https://github.com/langxecho/basic.git",
+  "homepage": "https://github.com/langxecho/basic",
+  "bugs": {
+    "url": "https://github.com/langxecho/basic/issues",
+    "email": "your_email@example.com"
+  },
+  "engines": {
+    "harmonyos": ">=5.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "files": [
+    "Index.ets",
+    "BuildProfile.ets",
+    "src/**/*",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "build-profile.json5",
+    "consumer-rules.txt",
+    "obfuscation-rules.txt"
+  ]
+}
+
